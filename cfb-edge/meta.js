@@ -1,1 +1,1 @@
-window.CFB_META={"generated":"2026-09-16T06:50:41","season":2026,"week":3,"mode":"upcoming","counts":{"games":75,"teams":139}};
+window.CFB_META={"generated":"2026-12-03T05:53:00","season":2026,"week":14,"mode":"upcoming","counts":{"games":10,"teams":139}};
